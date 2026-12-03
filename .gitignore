@@ -7,3 +7,5 @@ Data/
 Graphs/
 CSV exports/
 ASCII creator.py
+.DS_Store
+.cache
